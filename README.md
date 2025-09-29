@@ -1,2 +1,3 @@
-# Blog-
-Blog Simples com Banco de Dados. 
+# Blog - 😎
+💻Blog simples para uma empresa de tecnologia💻
+
